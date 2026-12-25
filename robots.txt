@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://haidadm72-maker.github.io/polar-night/sitemap.xml
